@@ -1,12 +1,12 @@
 {
-    "version": "0.32.0",
+    "version": "0.33.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/saiph-ti/upuai-cli/releases/download/v0.32.0/upuai_0.32.0_windows_x86_64.zip",
+            "url": "https://github.com/saiph-ti/upuai-cli/releases/download/v0.33.0/upuai_0.33.0_windows_x86_64.zip",
             "bin": [
                 "upuai.exe"
             ],
-            "hash": "56c1ca31cb30c8278d87443b90a1b72fbe3aa4072f5899755c8d70e29eb552dd"
+            "hash": "432d82c9211a44bd8cfb7b32759ba27b526c7f8038ca9d61e8930dfaefe0aff2"
         }
     },
     "homepage": "https://upuai.cloud",
